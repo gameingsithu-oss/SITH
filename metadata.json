@@ -1,0 +1,6 @@
+{
+  "name": "Sith v1 bugs",
+  "description": "Complete bug audit, paired fixes, SQL blueprint, missing features, and engagement playbook for Minds by SITH v1 — printable and downloadable as PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
